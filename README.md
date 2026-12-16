@@ -1,161 +1,45 @@
-<!-- ===================== HERO ===================== -->
-
 <div align="center">
 
-# 👋 Hi, I'm Nakul JM
+# Hi, I'm Nakul JM
 
-### 🤖 AI & Machine Learning Student | Builder | Problem Solver
+### B.Tech AI & Machine Learning Student · AI Safety · Computer Vision
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+AI+that+knows+when+it+can+be+trusted.;Learning+Machine+Learning+%7C+Deep+Learning;Turning+ideas+into+working+systems+%F0%9F%9A%80" />
-
-<br>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME?tab=followers">
-<img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nakul-jm-4281b6396/)
+[![GitHub followers](https://img.shields.io/github/followers/nakul-jm?style=flat-square&label=Follow&logo=github)](https://github.com/nakul-jm?tab=followers)
 
 </div>
 
----
+## Building dependable AI systems
 
-## 🧠 About Me
+I’m a B.Tech student focused on turning machine-learning ideas into useful, responsible software. My current interests are **AI safety**, **computer vision**, **deep learning**, and the engineering practices that make AI systems more reliable.
 
-I'm a **2nd-year BTech Artificial Intelligence & Machine Learning student**
-who enjoys turning ideas into real working systems.
+- Developing practical ML and computer-vision projects
+- Exploring guardrails, evaluation, and trustworthy AI
+- Learning by building, testing, and shipping
 
-I'm especially interested in:
+## Selected work
 
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 👁️ Computer Vision
-- 🔬 Deep Learning
-- 📊 Data & Probability
-- 🛠️ Building practical AI projects
+| Project | What it explores | Stack |
+| --- | --- | --- |
+| [AI Safety & Security Gateway](https://github.com/nakul-jm/Evaluated-Guardrail-Agent-with-CI) | Policy-driven guardrails, protected tool execution, adversarial evaluation, and CI regression checks for LLM applications. | Python · CI/CD · Observability |
+| [Intelligent Traffic System](https://github.com/nakul-jm/intelligent-traffic-system-urban-conditions) | Real-time vehicle tracking and traffic analysis for urban mobility use cases. | Computer Vision |
+| [Deepfake Detection](https://github.com/nakul-jm/deepfake-detection-using-cnn) | Image classification with a MobileNetV2-based CNN for distinguishing authentic and manipulated images. | Python · TensorFlow · OpenCV |
+| [Lung Cancer Detection](https://github.com/nakul-jm/lung-cancer-detection) | CT-image preprocessing, watershed segmentation, and CNN-based classification research. | Python · Deep Learning |
 
-> **"Don't just build models. Build systems that know when their predictions
-> deserve to be trusted."**
-
----
-
-## 🚀 What I'm Building
-
-### 🧠 Self-Aware AI
-
-My current flagship project is **Self-Aware AI** — an
-uncertainty-aware machine learning system designed to evaluate
-how reliable its own predictions are.
-
-Instead of simply asking:
-
-> **"What is the prediction?"**
-
-the system also asks:
-
-> **"How confident should I be in this prediction?"**
-
-### 🔍 The system combines
-
-- 🎯 Prediction Confidence
-- 📊 Prediction Entropy
-- 🔄 MC-Dropout Stability
-- 🧮 Learned Reliability
-- 🌡️ Temperature Scaling
-- ⚠️ Uncertainty Detection
-- 🚦 TRUST / UNCERTAIN / UNKNOWN decisions
-
-### 📈 Current Results
-
-| Metric | Result |
-|---|---:|
-| 🧪 MNIST Test Accuracy | **98.89%** |
-| 🎯 Calibrated Accuracy | **98.20%** |
-| 📏 Calibration ECE | **0.97%** |
-| 🔬 High-Confidence Predictions | **481** |
-| ❌ High-Confidence Errors | **0** |
-
-> The goal isn't to make AI blindly confident.
-> The goal is to make AI **more aware of when confidence may be unreliable.**
-
-🔗 **[View Self-Aware AI →](https://github.com/YOUR_USERNAME/Self-Aware-AI)**
-
----
-
-## ⚙️ Tech Stack
-
-### Programming
+## Toolkit
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,sql" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,sql,pytorch,tensorflow,sklearn,opencv,git,github,vscode" alt="Python, C++, C, SQL, PyTorch, TensorFlow, scikit-learn, OpenCV, Git, GitHub, VS Code" />
 </p>
 
-### AI / Machine Learning
+## Currently learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
-</p>
+- Reliable and evaluated AI systems
+- Deep learning and computer vision
+- Software engineering foundations for ML products
 
-### Tools
+## Let’s connect
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+I’m always glad to connect with people building thoughtful AI products, working on applied ML, or learning in public.
 
----
-
-## 🧪 Featured Project
-
-<div align="center">
-
-### 🤖 Self-Aware AI
-
-**Can an AI recognize when it should NOT trust itself?**
-
-<br>
-
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="500">
-
-<br><br>
-
-[![Repository](https://img.shields.io/badge/View%20Project-Self--Aware--AI-00F7FF?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME/Self-Aware-AI)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
-
-## 🎯 Currently Learning
-
-```text
-Artificial Intelligence     ███████████████████░  95%
-Machine Learning             ██████████████████░░  90%
-Deep Learning                ████████████████░░░░  80%
-Computer Vision              ███████████████░░░░░  75%
-Data Structures              ██████████████░░░░░░  70%
-Software Engineering         ████████████░░░░░░░░  60%
+[LinkedIn](https://www.linkedin.com/in/nakul-jm-4281b6396/) · [GitHub](https://github.com/nakul-jm)
