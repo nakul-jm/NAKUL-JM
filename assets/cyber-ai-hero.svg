@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Nakul JM — AI and Machine Learning</title>
+  <desc id="desc">Animated cyber AI profile banner</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080d1f"/><stop offset=".55" stop-color="#101643"/><stop offset="1" stop-color="#061b28"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" x2="1"><stop stop-color="#5eeaff"/><stop offset=".5" stop-color="#8f73ff"/><stop offset="1" stop-color="#ff6bc8"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#75d7ff" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#grid)"/>
+  <g opacity=".7" fill="#7fe8ff">
+    <circle cx="85" cy="90" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="330" r="3"><animate attributeName="opacity" values="1;.15;1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="86" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="330" r="2"><animate attributeName="opacity" values="1;.2;1" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#glow)" opacity=".82">
+    <path d="M0 115H235L275 155H440"><animate attributeName="stroke-dasharray" values="0 800;800 0" dur="3.5s" repeatCount="indefinite"/></path>
+    <path d="M1200 305H975L935 265H765"><animate attributeName="stroke-dasharray" values="0 800;800 0" dur="4.2s" repeatCount="indefinite"/></path>
+    <path d="M30 345H265L310 300H422" stroke="#5eeaff"><animate attributeName="stroke-dasharray" values="0 700;700 0" dur="3.8s" repeatCount="indefinite"/></path>
+  </g>
+  <g transform="translate(600 210)" filter="url(#glow)">
+    <circle r="115" fill="#0b1536" stroke="url(#neon)" stroke-width="2" opacity=".9">
+      <animate attributeName="r" values="112;118;112" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="88" fill="none" stroke="#5eeaff" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="5 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
+    <path d="M-45 18 Q0-72 45 18V58H-45Z" fill="#18275c" stroke="#83ebff" stroke-width="2"/>
+    <path d="M-50 0 Q0-66 50 0L40 18Q0 40-40 18Z" fill="#0c1738" stroke="url(#neon)" stroke-width="2"/>
+    <path d="M-27-4H27" stroke="#74efff" stroke-width="3" stroke-linecap="round"><animate attributeName="opacity" values=".35;1;.35" dur="1.3s" repeatCount="indefinite"/></path>
+    <circle cx="-17" cy="-4" r="3" fill="#d8ffff"/><circle cx="17" cy="-4" r="3" fill="#d8ffff"/>
+    <path d="M-26 38H26" stroke="#8d79ff" stroke-width="2"/>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="600" y="72" fill="#92efff" font-size="13" letter-spacing="5">AI • SAFETY • COMPUTER VISION</text>
+    <text x="600" y="365" fill="url(#neon)" font-size="43" font-weight="700" letter-spacing="8">NAKUL JM</text>
+    <text x="600" y="392" fill="#c7d6ff" font-size="14" letter-spacing="2">BUILDING DEPENDABLE AI SYSTEMS</text>
+  </g>
+  <rect x="24" y="24" width="1152" height="372" rx="14" fill="none" stroke="#7eeeff" stroke-opacity=".34"/>
+</svg>

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/nakul-jm/NAKUL-JM/main/assets/cyber-ai-hero.svg" width="100%" alt="Animated cyber AI banner for Nakul JM" />
+
 # Hi, I'm Nakul JM
 
 ### B.Tech AI & Machine Learning Student · AI Safety · Computer Vision
